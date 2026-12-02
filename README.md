@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202611301707">
-    <img alt="Updated 30 Nov 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 29 Nov, notes-app: Run Prettier on the 7 files that drifted from the format (#29); 28 Nov, til: LLM-as-judge (the shape you ask for): I wrote my judge loop… (#68); 27 Nov, til: Valid Palindrome (clean, then two pointers): I built a clea… (#67); 22 Nov, ai-practice: Add the L05 Gradio chat notebook. Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (28 Nov 2026): LLM-as-judge (the shape you ask for): I wrote my judge loop from memory with a new question of my own, how many t's are in 'letters'. My first letter asked the judge for explanations and showed the format as {'ranking':[answer,numbers]}, so gpt-5-mini sent the ranking back as dicts holding the answers, and entries[n - 1] crashed with a TypeError. My coach's rule fixed it: the shape you ask for must be the shape your code reads. With {'ranking': [answer numbers], 'reason': 'one sentence'} in the letter, it returned [2, 1] and both numbers mapped to the right model names." src="./assets/live-light.svg?v=202611301707" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612020000">
+    <img alt="Updated 2 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 1 Dec, til: Longest Consecutive Sequence (sorted, then a run counter): … (#70); 29 Nov, notes-app: Run Prettier on the 7 files that drifted from the format (#29); 28 Nov, til: LLM-as-judge (the shape you ask for): I wrote my judge loop… (#68); 27 Nov, til: Valid Palindrome (clean, then two pointers): I built a clea… (#67). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (1 Dec 2026): Longest Consecutive Sequence (sorted, then a run counter): After building it with hints earlier in the day, I rewrote it from memory in the evening: walk sorted(set(nums)), keep current and count, add 1 when a number is exactly current + 1 and start again at count = 1 when it isn't, and check longest after both branches. One hint named the two lines with slips, and I fixed them myself: a leftover longest = i, and count=+1, which sets count to +1 instead of adding. It passes all 11 local tests, but LeetCode rejects it, because sorting is O(n log n) and the problem asks for O(n), so the next step is the O(n) version with a set." src="./assets/live-light.svg?v=202612020000" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202611301707">
-    <img alt="My contribution graph for the last year: 310 contributions on 52 days. A snake takes a random route through every day, new each morning, eats the 52 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202611301707" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612020000">
+    <img alt="My contribution graph for the last year: 312 contributions on 53 days. A snake takes a random route through every day, new each morning, eats the 53 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612020000" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->
