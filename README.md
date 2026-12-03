@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612020000">
-    <img alt="Updated 2 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 1 Dec, til: Longest Consecutive Sequence (sorted, then a run counter): … (#70); 29 Nov, notes-app: Run Prettier on the 7 files that drifted from the format (#29); 28 Nov, til: LLM-as-judge (the shape you ask for): I wrote my judge loop… (#68); 27 Nov, til: Valid Palindrome (clean, then two pointers): I built a clea… (#67). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (1 Dec 2026): Longest Consecutive Sequence (sorted, then a run counter): After building it with hints earlier in the day, I rewrote it from memory in the evening: walk sorted(set(nums)), keep current and count, add 1 when a number is exactly current + 1 and start again at count = 1 when it isn't, and check longest after both branches. One hint named the two lines with slips, and I fixed them myself: a leftover longest = i, and count=+1, which sets count to +1 instead of adding. It passes all 11 local tests, but LeetCode rejects it, because sorting is O(n log n) and the problem asks for O(n), so the next step is the O(n) version with a set." src="./assets/live-light.svg?v=202612020000" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612030516">
+    <img alt="Updated 3 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 2 Dec, til: Fix the Squares of a Sorted Array note: my coach asked which line is slowest (#72); 2 Dec, til: Squares of a Sorted Array (square, then sort): I wrote the … (#71); 1 Dec, til: Longest Consecutive Sequence (sorted, then a run counter): … (#70); 29 Nov, notes-app: Run Prettier on the 7 files that drifted from the format (#29). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (2 Dec 2026): Squares of a Sorted Array (square, then sort): I wrote the brute force: square each number into new_list, then return sorted(new_list). My first version sorted before squaring, which breaks on negatives because -4 becomes 16 after -1 becomes 1, and it also threw away the result of a sorted() call. When my coach asked which line is the slowest, I saw that sorted makes it O(n log n) time, with O(n) extra space for the new list." src="./assets/live-light.svg?v=202612030516" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612020000">
-    <img alt="My contribution graph for the last year: 312 contributions on 53 days. A snake takes a random route through every day, new each morning, eats the 53 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612020000" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612030516">
+    <img alt="My contribution graph for the last year: 316 contributions on 54 days. A snake takes a random route through every day, new each morning, eats the 54 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612030516" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->
