@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612102100">
-    <img alt="Updated 10 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 3 Dec, til: NumPy arrays vs lists (broadcasting): I built morning = np… (#73); 2 Dec, til: Fix the Squares of a Sorted Array note: my coach asked which line is slowest (#72); 2 Dec, til: Squares of a Sorted Array (square, then sort): I wrote the … (#71); 1 Dec, til: Longest Consecutive Sequence (sorted, then a run counter): … (#70). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (3 Dec 2026): NumPy arrays vs lists (broadcasting): I built morning = np.array(morning_list) next to the plain list and printed both doubled: morning_list*2 repeats the list, while morning*2 multiplies every number. I predicted the list line wrong and my coach explained it. When I cut morning to two values, morning + evening failed with a broadcast error, because arrays of shape (2,) and (3,) cannot be added element by element, and with 10.5 in the list morning.dtype came out as float64, since an array holds one type for all its values." src="./assets/live-light.svg?v=202612102100" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612112207">
+    <img alt="Updated 11 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 11 Dec, til: 3Sum (brute force, three loops): I checked every triple wit… (#77); 3 Dec, til: NumPy arrays vs lists (broadcasting): I built morning = np… (#73); 2 Dec, til: Fix the Squares of a Sorted Array note: my coach asked which line is slowest (#72); 2 Dec, til: Squares of a Sorted Array (square, then sort): I wrote the … (#71). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (11 Dec 2026): 3Sum (brute force, three loops): I checked every triple with for i in range(len(nums)), for j in range(i+1, len(nums)) and for k in range(j+1, len(nums)), and kept each triple that adds to 0 as tuple(sorted(group)) in a set, so the same three numbers found in a different order count once. My first answer.add(sort) failed with TypeError: unhashable type: 'list', because a set cannot hold a list, so the sorted list had to become a tuple. Three loops was my idea, but typing every line took twelve question-hints from my coach, and it is O(n^3), so it timed out on the largest test." src="./assets/live-light.svg?v=202612112207" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612102100">
-    <img alt="My contribution graph for the last year: 325 contributions on 61 days. A snake takes a random route through every day, new each morning, eats the 61 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612102100" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612112207">
+    <img alt="My contribution graph for the last year: 327 contributions on 62 days. A snake takes a random route through every day, new each morning, eats the 62 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612112207" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->
