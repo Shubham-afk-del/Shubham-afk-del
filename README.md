@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612142256">
-    <img alt="Updated 14 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 14 Dec, til: Move Zeroes (reader and writer, two pointers in the same di… (#82); 14 Dec, til: Reverse String (two pointers from both ends): Three weeks a… (#81); 13 Dec, til: NumPy sums along an axis (axis 0 vs axis 1): I rebuilt my s… (#80); 13 Dec, til: Container With Most Water (two pointers): I start left at… (#79). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (14 Dec 2026): Move Zeroes (reader and writer, two pointers in the same direction): A reader i walks the whole list and a writer w marks the next seat for a non-zero number: when nums[i] != 0 I swap nums[i], nums[w] = nums[w], nums[i] and move w up by one, so the non-zero numbers keep their order and the zeros drift to the end, all in place. It took a lot of help from my coach: my first version checked the writer's position with if w != 0 instead of the number, and my coach's picture of seats showed me that w is a seat number while nums[w] is whatever sits there. Testing != 0 rather than > 0 makes negative numbers count as non-zero too, and one pass makes it O(n) time with O(1) extra space." src="./assets/live-light.svg?v=202612142256" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612160122">
+    <img alt="Updated 16 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 15 Dec, til: Remove Duplicates from Sorted Array (reader and writer): A … (#84); 14 Dec, til: Move Zeroes (reader and writer, two pointers in the same di… (#82); 14 Dec, til: Reverse String (two pointers from both ends): Three weeks a… (#81); 13 Dec, til: NumPy sums along an axis (axis 0 vs axis 1): I rebuilt my s… (#80). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (15 Dec 2026): Remove Duplicates from Sorted Array (reader and writer): A writer w stays on the last kept number while a reader r walks the list, and when nums[w] != nums[r] I move w up and copy nums[w] = nums[r], so each different number lands once at the front in order, and I return w + 1 as the count. It took eleven hints from my coach: I had copied before moving the writer, used a bare return, and traced my plan instead of my code, and it passed all 12 tests after those fixes. The list is sorted, so duplicates sit next to each other and one pass is enough, O(n) time with O(1) extra space." src="./assets/live-light.svg?v=202612160122" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612142256">
-    <img alt="My contribution graph for the last year: 340 contributions on 65 days. A snake takes a random route through every day, new each morning, eats the 65 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612142256" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612160122">
+    <img alt="My contribution graph for the last year: 342 contributions on 66 days. A snake takes a random route through every day, new each morning, eats the 66 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612160122" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->
