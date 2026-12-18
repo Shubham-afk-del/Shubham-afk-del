@@ -63,7 +63,7 @@ export const shortDate = (iso) =>
 /** The about card: his own words from the portfolio, cut to sit beside the numbers. */
 export const about = [
   "For three years I was on the other end of the ticket: triaging fifty incidents a day, administering Active Directory and keeping SLAs green for enterprise clients. Near the end I built a Python tool that used a language model to turn prose access requests into directory changes, and I approved every one.",
-  "Now I'm doing an MSc in AI and Computer Science at Northeastern University London. My dissertation tests guardrails for LLM agents: if a rule blocks one large refund, does the agent split it into many small ones that each pass?",
+  "Now I'm doing an MSc in AI and Computer Science at Northeastern University London. My dissertation, submitted in December 2026, tested guardrails for LLM agents: if a rule blocks one large refund, does the agent split it into small ones that each pass? Splitting was rare (8 of 1,674 sessions). A limit that remembers past payments cut what a scripted splitter could take by 70%, but refused more honest refund requests the longer it remembered.",
   "I'm open to AI and ML internships, including summer 2027 or an MSc placement, and to full-time roles from February 2027.",
 ];
 
