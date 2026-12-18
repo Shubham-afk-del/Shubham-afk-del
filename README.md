@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612171146">
-    <img alt="Updated 17 Dec 2026. The assistant, measured 15 Oct 2026: recall at 10 of 0.99 with hybrid search and reranking, 77 of 86 answer checks passed, 8 of 10 prompt injections resisted, first word after 11.8 seconds at the median. Latest commits: 16 Dec, til: Remove Element (reader and writer, copy then step): On this… (#85); 15 Dec, til: Remove Duplicates from Sorted Array (reader and writer): A … (#84); 14 Dec, til: Move Zeroes (reader and writer, two pointers in the same di… (#82); 14 Dec, til: Reverse String (two pointers from both ends): Three weeks a… (#81). Assistant deployed 17 Oct, assistant CI passing, portfolio online. Today I learned (16 Dec 2026): Remove Element (reader and writer, copy then step): On this new problem I matched the reader and writer pattern (in my words, checking is the reader's work and removing is the writer's work), and my code was right on the first try, 12 of 12 tests: a reader i walks the list, a writer w points at the next empty seat, and when nums[i] != k (k is my name for the value to remove) I copy nums[w] = nums[i], then move w up, so return w is the count of kept numbers. I first said the extra space was O(n); my coach's scoreboard picture showed it is O(1), since the list changes in place, and the single pass is O(n) time." src="./assets/live-light.svg?v=202612171146" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612181127">
+    <img alt="Updated 18 Dec 2026. The assistant, measured 10 Dec 2026: recall at 10 of 0.99 with hybrid search and reranking, 88 of 91 answer checks passed, 10 of 10 prompt injections resisted, first word after 1.8 seconds at the median. Latest commits: 17 Dec, portfolio-assistant: Write a broken answer again with the next model; 17 Dec, portfolio-assistant: Say where a Gemini stream broke off; 17 Dec, portfolio-assistant: Ask for the identity answer only when the question asks what the assistant is; 17 Dec, portfolio-assistant: Give each question one deadline so an answer never ends silently. Assistant deployed 17 Dec, assistant CI passing, portfolio online. Today I learned (16 Dec 2026): Remove Element (reader and writer, copy then step): On this new problem I matched the reader and writer pattern (in my words, checking is the reader's work and removing is the writer's work), and my code was right on the first try, 12 of 12 tests: a reader i walks the list, a writer w points at the next empty seat, and when nums[i] != k (k is my name for the value to remove) I copy nums[w] = nums[i], then move w up, so return w is the count of kept numbers. I first said the extra space was O(n); my coach's scoreboard picture showed it is O(1), since the list changes in place, and the single pass is O(n) time." src="./assets/live-light.svg?v=202612181127" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612171146">
-    <img alt="My contribution graph for the last year: 344 contributions on 67 days. A snake takes a random route through every day, new each morning, eats the 67 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612171146" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612181127">
+    <img alt="My contribution graph for the last year: 360 contributions on 68 days. A snake takes a random route through every day, new each morning, eats the 68 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612181127" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->

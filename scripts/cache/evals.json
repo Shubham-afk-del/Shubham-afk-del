@@ -1,9 +1,9 @@
 {
-  "cases": 86,
-  "passed": 77,
-  "injections": "8/10",
+  "cases": 91,
+  "passed": 88,
+  "injections": "10/10",
   "recall10": 0.9852941176470589,
   "mrr": 0.9140522875816993,
-  "firstWordP50": 11779,
-  "measuredAt": "2026-10-15T08:14:25.198Z"
+  "firstWordP50": 1769,
+  "measuredAt": "2026-12-10T23:59:15.311Z"
 }
