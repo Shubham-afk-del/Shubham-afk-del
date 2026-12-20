@@ -56,8 +56,8 @@
 <!-- LIVE:START -->
 <a href="https://github.com/Shubham-afk-del/portfolio-assistant">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612191052">
-    <img alt="Updated 19 Dec 2026. The assistant, measured 10 Dec 2026: recall at 10 of 0.99 with hybrid search and reranking, 88 of 91 answer checks passed, 10 of 10 prompt injections resisted, first word after 1.8 seconds at the median. Latest commits: 18 Dec, portfolio-assistant: Upgrade Next.js to 16.4.6; 17 Dec, portfolio-assistant: Write a broken answer again with the next model; 17 Dec, portfolio-assistant: Say where a Gemini stream broke off; 17 Dec, portfolio-assistant: Ask for the identity answer only when the question asks what the assistant is. Assistant deployed 18 Dec, assistant CI passing, portfolio online. Today I learned (16 Dec 2026): Remove Element (reader and writer, copy then step): On this new problem I matched the reader and writer pattern (in my words, checking is the reader's work and removing is the writer's work), and my code was right on the first try, 12 of 12 tests: a reader i walks the list, a writer w points at the next empty seat, and when nums[i] != k (k is my name for the value to remove) I copy nums[w] = nums[i], then move w up, so return w is the count of kept numbers. I first said the extra space was O(n); my coach's scoreboard picture showed it is O(1), since the list changes in place, and the single pass is O(n) time." src="./assets/live-light.svg?v=202612191052" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dark.svg?v=202612201056">
+    <img alt="Updated 20 Dec 2026. The assistant, measured 10 Dec 2026: recall at 10 of 0.99 with hybrid search and reranking, 88 of 91 answer checks passed, 10 of 10 prompt injections resisted, first word after 1.8 seconds at the median. Latest commits: 19 Dec, til: Maximum Average Subarray I (fixed-size sliding window): On … (#88); 18 Dec, portfolio-assistant: Upgrade Next.js to 16.4.6; 17 Dec, portfolio-assistant: Write a broken answer again with the next model; 17 Dec, portfolio-assistant: Say where a Gemini stream broke off. Assistant deployed 18 Dec, assistant CI passing, portfolio online. Today I learned (19 Dec 2026): Maximum Average Subarray I (fixed-size sliding window): On this new problem (#643) I added up the first k numbers once with total = sum(nums[:k]), then slid the window one step at a time: total += nums[i] brings in the new number and total -= nums[i - k] drops the one that just left (that line came from a skeleton my coach gave me on the window card just before). I kept every window total in box and returned max(box) / k. It took six hints: I first planned to sort, I started box = [] so the first window's total was missing, and my max(box) sat inside the loop, which gave 0.0 when the list has exactly k numbers and took 6.58 s on the big test. With box = [total] and the max after the loop it passed 14 of 14 tests, the big one in 0.003 s, and LeetCode accepted it. Each slide is one add and one subtract, so the whole pass is O(n) time." src="./assets/live-light.svg?v=202612201056" width="100%">
   </picture>
 </a>
 <!-- LIVE:END -->
@@ -65,8 +65,8 @@
 <!-- CONTRIB:START -->
 <a href="https://github.com/Shubham-afk-del">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612191052">
-    <img alt="My contribution graph for the last year: 365 contributions on 69 days. A snake takes a random route through every day, new each morning, eats the 69 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612191052" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=202612201056">
+    <img alt="My contribution graph for the last year: 368 contributions on 70 days. A snake takes a random route through every day, new each morning, eats the 70 days I contributed and grows, paints the rest green, then the graph fades back to the real data." src="./assets/contrib-light.svg?v=202612201056" width="100%">
   </picture>
 </a>
 <!-- CONTRIB:END -->
